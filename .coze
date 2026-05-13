@@ -1,0 +1,9 @@
+[project]
+requires = ["python"]
+project_type = ""
+
+[preview]
+preview_enable = "disabled"
+
+[subprojects]
+path = ["AP"]

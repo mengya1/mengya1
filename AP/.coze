@@ -1,0 +1,8 @@
+[project]
+sub_id = "ffc676ca"
+name = "AP"
+requires = ["python"]
+project_type = ""
+
+[preview]
+preview_enable = "disabled"
